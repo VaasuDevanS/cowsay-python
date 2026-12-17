@@ -586,4 +586,41 @@ CHARS_SOLUTIONS = {
                                                            |      /       |       \       |
 """,
 
+    'tung_tung_tung_sahur': r"""
+  _________________________________________________
+ /                                                 \
+| Lorem ipsum dolor sit amet, consetetur sadipscing |
+|  elitr, sed diamnonumy eirmod tempor invidunt ut  |
+| labore et dolore magna aliquyam erat,sed diam vol |
+| uptua. At vero eos et accusam et justo duo dolore |
+| s et ea rebum.                                    |
+ \                                                 /
+  =================================================
+                                                     \
+                                                      \
+                                                       \
+                                                           .------------.
+                                                         .'  .--------.  '.
+                                                        | '-.__________.-' |
+                                                        |  .---.    .---.  |
+                                                        | /     \  /     \ |
+                                                        |(   @   )(   @   )|
+                                                        | \_____/  \_____/ |
+                                                        |        (_        |
+                                                        |  `-._______,-'   |
+                                                        |    \_____.-'     |
+                                                        |  :      |     :  |
+                                                       /|  :      |     :  |\
+                                                      / |  .      |     .  | \
+                                                     |  |         |        |  |
+                                                     |  |  :      .     :  |  |
+                                                      \(o) :            .  | /
+                                                       // '.____________.'(_)
+                                                      //      | |    | |
+                                                     / /      | |    | |
+                                                    /  /      | |    | |
+                                                   /  /    ___/ |    | \___
+                                                  (__/    (_____/    \_____)
+""",
+
 }
