@@ -139,7 +139,7 @@ $ cowsay -t "Hello World" -c "tux"
 >>> cowsay.char_names
 ['beavis', 'cheese', 'cow', 'daemon', 'dragon', 'fox', 'ghostbusters', 'kitty',
 'meow', 'miki', 'milk', 'octopus', 'pig', 'stegosaurus', 'stimpy', 'trex', 
-'turkey', 'turtle', 'tux']
+'tung_tung_tung_sahur', 'turkey', 'turtle', 'tux']
 
 
 >>> cowsay.char_funcs
@@ -149,8 +149,8 @@ $ cowsay -t "Hello World" -c "tux"
 'tux': <function func at 0x104d28f70>}
 
 
->>> len(cowsay.chars)
-19
+>>> len(cowsay.char_names)
+20
 ```
 
 # Contributers
